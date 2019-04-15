@@ -147,7 +147,7 @@ That is, in regex: ^(name string).
 	* image contains the data that user cares most about.
 	* Such as figure, default equipment, and so on.
 	* BTW, language on the image is Chinese, due to the data I hold now.
-	* -
+	* -space-line-
 	* 以一张低分辨率的jpg|png图片作为响应
 	* 图片包含了一些最重要的信息，比如属性和初始装备等。
 	* (其实是萌百舰C板的数据表格的截图)
