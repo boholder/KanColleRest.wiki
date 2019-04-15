@@ -1,6 +1,6 @@
 # [This project isn't runable yet,this document is just for pre-design.]
 ---
-## Welcome to the KanColleREST wiki!
+## Welcome to the [KanColleREST](https://github.com/boholder/KanColleREST) wiki!
 
 This wiki will give you two tutorials, 
 
@@ -22,7 +22,7 @@ so please forgive and point out the grammar and spelling errors
 
 in the English part of this project, I'll be grateful for it.
 
-## 欢迎来到[KanColleREST]项目的Wiki!
+## 欢迎来到 [KanColleREST](https://github.com/boholder/KanColleREST) 项目的Wiki!
 
 本Wiki将给出服务器架设教程、与Web API使用教程在内的两种教程，以供感兴趣的朋友们参考。
 
@@ -32,7 +32,7 @@ in the English part of this project, I'll be grateful for it.
 
 ## Documention 文档
 
-* Web API
+* [Web API](https://github.com/boholder/KanColleREST/wiki/WebAPI)
 * Server Setup tutorial 架设教程
 * Miscellaneous documentation 杂项
 
@@ -43,4 +43,5 @@ in the English part of this project, I'll be grateful for it.
 
 ## Acknowledgement 致谢
 
-* This is left until the project is completed.
+* [Diablohu](https://github.com/Diablohu) who provides excellent dataset and show me how to use them.
+* [Bluefissure](https://github.com/Bluefissure) who's proj [FFXIVBOT](https://github.com/Bluefissure/FFXIVBOT) inspired me.
