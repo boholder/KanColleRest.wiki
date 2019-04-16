@@ -29,9 +29,9 @@ URL中的`v1`表示1.0版本，我不敢保证我的设计完美到不需要修�
 ### Ship 舰娘
 
 * [v1/ship/info](https://github.com/boholder/KanColleREST/wiki/api.ship.info)	
-		* Ship's figure&other text info	
-		* 舰娘属性，以及其他能用文本表述的内容
+	* Ship's figure&other text info	
+	* 舰娘属性，以及其他能用文本表述的内容
 
 * ~~[v1/ship/cg]()~~
-		* Ship's ingame picture (card/regular image/seasonal image etc)
-		* 舰娘的立绘卡片/常规立绘/限定立绘 etc
+	* Ship's ingame picture (card/regular image/seasonal image etc)
+	* 舰娘的立绘卡片/常规立绘/限定立绘 etc
