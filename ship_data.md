@@ -4,7 +4,7 @@ This structure basically exposes all the fields of [this database](https://githu
 
 But there are some modifications about key's value for this project
 
-to remove the relationship with other databases.
+to remove the relationship with other collections.
 
 Changes will be directly reflected in the key's value of the response.
 
