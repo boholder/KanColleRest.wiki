@@ -31,13 +31,13 @@ For details, please refer to the corresponding section below.
 |parameter name|mandatory parameter|values|default value|brief description|
 |---|---|---|---|---|
 |match|Yes|user input|N/A|ship'name in some format|
-|matchfmt|No|`ja_kana`<br>`ja_jp`<br>`ja_romaji` <br>`zh_hans`|`zh_hans`|舰娘名格式|
+|matchfmt|No|`ja_kana`<br>`ja_jp`<br>`ja_romaji` <br>`zh_cn`|`zh_cn`|舰娘名格式|
 |resfmt|No|`json`<br>`img`|`json`|响应数据的格式|
 ---
 |参数名|是否必须|取值|默认值|简单说明|
 |---|---|---|---|---|
 |match|是|用户输入|N/A|某种格式的舰娘名字|
-|matchfmt|否|`ja_kana`<br>`ja_jp`<br>`ja_romaji` <br>`zh_hans`|`zh_hans`|舰娘名格式|
+|matchfmt|否|`ja_kana`<br>`ja_jp`<br>`ja_romaji` <br>`zh_cn`|`zh_cn`|舰娘名格式|
 |resfmt|否|`json`<br>`img`|`json`|响应数据的格式|
 
 ### 1. match	(match text)	匹配文字（舰娘名）
@@ -68,7 +68,7 @@ That is, in regex: ^(name string).
 
 |Mandatory parameter?|是否必须？|No|
 |---|---|---|
-|Default value|默认值|`zh_hans`|
+|Default value|默认值|`zh_cn`|
 
 #### Values&meaning 取值与含义
 
@@ -92,7 +92,7 @@ That is, in regex: ^(name string).
 	* 日语罗马音格式，例：nagato
 	* 大小写不敏感
 	
-* `zh_hans`
+* `zh_cn`
 	* Simplified Chinese format, example : 长门
 	* 简体中文格式，例：长门
 	* 不支持玩梗式别称，所以别忘了丸优、秋津丸之类的正名，会伤心的，她们。
@@ -262,7 +262,7 @@ Take Shiratsuyu Class Destroyer: **Murasame** as an example.
 
 URL :
 
-**host/v1/ship/info? `match=村雨` & `matchfmt=zh_hans` & `resfmt=json`**
+**host/v1/ship/info? `match=村雨` & `matchfmt=zh_cn` & `resfmt=json`**
 
 ```
 Haven't written yet
@@ -272,6 +272,6 @@ Haven't written yet
 
 URL :
 
-**host/v1/ship/info? `match=村雨` & `matchfmt=zh_hans` & `resfmt=img`**
+**host/v1/ship/info? `match=村雨` & `matchfmt=zh_cn` & `resfmt=img`**
 
 ![](https://i.ibb.co/wQLdQ01/1.jpg)
