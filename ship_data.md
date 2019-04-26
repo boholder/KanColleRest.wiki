@@ -1,17 +1,17 @@
 ## Introduction 介绍
 
-This structure basically exposes all the fields of [this database](https://github.com/TeamFleet/WhoCallsTheFleet-DB/blob/master/db/ships.nedb).
+This structure basically exposes all the fields of [this collection](https://github.com/TeamFleet/WhoCallsTheFleet-DB/blob/master/db/ships.nedb).
 
-But there are some modifications about key's value for this project
+But there are some modifications about field's value for this project
 
 to remove the relationship with other collections.
 
-Changes will be directly reflected in the key's value of the response.
+Changes will be directly reflected in the field's value of the response.
 
-本结构基本暴露了[这个数据库](https://github.com/TeamFleet/WhoCallsTheFleet-DB/blob/master/db/ships.nedb)
+本结构基本暴露了[这个集合](https://github.com/TeamFleet/WhoCallsTheFleet-DB/blob/master/db/ships.nedb)
 的所有字段，
 
-但为了切断本结构与其他数据库的关联，我做了一些字段内容上的改动。
+但为了切断本结构与其他集合的关联，我做了一些字段内容上的改动。
 
 改动将直接体现在响应返回的键值对的值上。
 
@@ -59,7 +59,8 @@ Changes will be directly reflected in the key's value of the response.
 	* `hp` 耐久
 	* `hp_max`	
 		* 耐久最大值，有可能大于婚后理论值，此时以婚后理论值为准
-		* *Max hp,it may be greater than the theoretical value after marriage. At this time, based on the theoretical value of marriage.*
+		* *Max hp,it may be greater than the theoretical value after marriage. *
+		* *At this time, based on the theoretical value of marriage.*
 	* `armor` 装甲
 	* `armor_max` 装甲最大值
 	* `evasion` 回避
@@ -112,12 +113,21 @@ Changes will be directly reflected in the key's value of the response.
 	* `ammo` 弹耗
 	* `steel` 钢耗
 	
-* `additional_item_types` [string] 额外可装备类型
+* `additional_item_types` {[string]} 额外可装备类型
 	* `ja_jp` 日文
 	* `en_us` 英语
 	* `zh_cn` 简体中文
 		* Each language have a independent list.
 		* 每个列表包含有不同语言的字符串。
+
+* `additional_disable_item_types` {[string]} 额外不可装备类型
+    * `ja_jp` 日文
+	* `en_us` 英语
+	* `zh_cn` 简体中文
+		* Each language have a independent list.
+		* 每个列表包含有不同语言的字符串。
+		* This field only appears on a very small number of ships, such as Tatsuta Kai Ni, who can't be equipped with a seaplane for general CL equipment.
+		* 该字段只在极少数船上出现，比如龙田改二，她不能装备一般轻巡能装备的水侦
 
 * `rels` 相关信息 *This Ship's CV & Illustrator name*
 	* `cv` 声优名
