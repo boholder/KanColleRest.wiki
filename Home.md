@@ -1,42 +1,46 @@
-## Introduction 介绍
 
-Here is [KanColleREST](https://github.com/boholder/KanColleREST) project's Web API Usage Tutorial.
+## Welcome to the KanColleREST wiki!
 
-~~Have a try on this demo: [not yet set](www.example.com)~~
+This wiki will give you two tutorials, 
 
-The design of this project does not involve authentication function for the time being.
+including the Server Setup tutorial and the Web API Usage Tutorial, 
 
-Moreover, all APIs only accept `GET` requests now.
+for those who are interested.
 
-Maybe we can implement a `POST` api with auth func for people who are willing to submit data.
+This wiki also provides miscellaneous documentation 
 
-这里是 [KanColleREST](https://github.com/boholder/KanColleREST) 项目的Web API 使用介绍。
+such as project design, project data sources, and more.
 
-~~我已经搭建了一个demo，来试一下: [not yet set](www.example.com)~~
+At the same time, these documents will be stored in 
 
-项目设计暂时不涉及认证模块（还没到实现非功能性需求）。
+the project's Document directory for offline reading.
 
-而且目前为止所有API只接受 `GET` 方法，也许以后会实现 `POST` 方法来方便提交数据，但这个要以后再说。
+The developer is not a native English speaker, 
 
-## How to use each API 各个API的使用方式
+so please forgive and point out the grammar and spelling errors 
 
-`v1` in URL stands for version 1.0, who know if there is a day when we need v2 to fix unreasonable design?
+in the English part of this project, I'll be grateful for it.
 
-URL中的`v1`表示1.0版本，我不敢保证我的设计完美到不需要修改，留个口总是好的。
+## 欢迎来到 KanColleREST 项目的Wiki!
 
-## API usage introduction pages 各API介绍分页面
+本Wiki将给出服务器架设教程、与Web API使用教程在内的两种教程，以供感兴趣的朋友们参考。
 
-### Ship 舰娘
+本Wiki还提供项目设计，项目数据来源等杂项文档。
 
-* [v1/ship/info](https://github.com/boholder/KanColleREST/wiki/api.ship.info)	
-	* Ship's figure&other text info	
-	* 舰娘属性，以及其他能用文本表述的内容
+同时这些文档会存在项目的Documention目录中，以供离线阅读。
 
-* ~~[v1/ship/cg]()~~
-	* Ship's ingame picture (card/regular image/seasonal image etc)
-	* 舰娘的立绘卡片/常规立绘/限定立绘 etc
-	
-* ~~v1/equip/info~~
-* ~~v1/equip/cg~~
+## Documention 文档
 
-Have code & push APIs above, but no time for writing doc temporarily.
+* [Web API](https://github.com/boholder/KanColleREST/wiki/WebAPI)
+* Server setup tutorial 架设教程
+* Miscellaneous documentation 杂项
+
+## Related projects and websites 相关项目及网站
+
+* [Who calls the fleet DB -@Diablohu](https://github.com/TeamFleet/WhoCallsTheFleet-DB)
+* [MoegirlWiki-KanColleColumn 萌娘百科-舰C版块](https://zh.moegirl.org/%E8%88%B0%E9%98%9FCollection#)
+
+## Acknowledgement 致谢
+
+* [@Diablohu](https://github.com/Diablohu) who provides excellent dataset and show me how to use them.
+* [@Bluefissure](https://github.com/Bluefissure) who's proj [FFXIVBOT](https://github.com/Bluefissure/FFXIVBOT) inspired me.
