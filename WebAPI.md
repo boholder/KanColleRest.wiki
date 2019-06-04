@@ -2,7 +2,7 @@
 
 Here is [KanColleREST](https://github.com/boholder/KanColleREST) project's Web API Usage Tutorial.
 
-~~Have a try on this demo: ~~
+~~Have a try on this demo: [not yet set](www.example.com)~~
 
 The design of this project does not involve authentication function for the time being.
 
@@ -12,7 +12,7 @@ Maybe we can implement a `POST` api with auth func for people who are willing to
 
 这里是 [KanColleREST](https://github.com/boholder/KanColleREST) 项目的Web API 使用介绍。
 
-~~我已经搭建了一个demo，来试一下: ~~
+~~我已经搭建了一个demo，来试一下: [not yet set](www.example.com)~~
 
 项目设计暂时不涉及认证模块（还没到实现非功能性需求）。
 
@@ -32,6 +32,11 @@ URL中的`v1`表示1.0版本，我不敢保证我的设计完美到不需要修�
 	* Ship's figure&other text info	
 	* 舰娘属性，以及其他能用文本表述的内容
 
-* ~~v1/ship/cg~~
+* ~~[v1/ship/cg]()~~
 	* Ship's ingame picture (card/regular image/seasonal image etc)
 	* 舰娘的立绘卡片/常规立绘/限定立绘 etc
+	
+* ~~v1/equip/info~~
+* ~~v1/equip/cg~~
+
+Have code & push APIs above, but no time for writing doc temporarily.
