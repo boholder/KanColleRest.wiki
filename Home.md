@@ -9,10 +9,9 @@ speaker, so please forgive and point out the grammar and spelling errors in this
 
 ## API
 
-All APIs only accept `GET` requests now. Maybe we can implement a `POST` api with auth func for people who are willing
-to submit data.
+All APIs only accept `GET` requests now.
 
-目前所有API只接受 `GET` 方法，也许以后会实现 `POST` 方法来方便提交数据。
+目前所有API只接受 `GET` 方法。
 
 ### How to use each API 各个API的使用方式
 
