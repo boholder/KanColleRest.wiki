@@ -29,20 +29,3 @@ URL中的`v1`表示1.0版本，留个修改的口总是好的。
 * [v1/ship/cg](https://github.com/boholder/KanColleREST/wiki/api-ship-cg)
     * Ships CG (regular CG/ seasonal limited CG/ other images about ships)
     * 舰娘的常规立绘，限定立绘及其他图片
-
-## Related projects and websites 相关项目及网站
-
-* [Who calls the fleet DB -@Diablohu](https://github.com/TeamFleet/WhoCallsTheFleet-DB)
-* [WhoCallsTheFleet-Pics -@Diablohu](https://github.com/TeamFleet/WhoCallsTheFleet-Pics)
-* [Moegirl Wiki KanColle Column 萌娘百科舰C版块](https://zh.moegirl.org/%E8%88%B0%E9%98%9FCollection#)
-
-## Acknowledgement 致谢
-
-* [@Diablohu](https://github.com/Diablohu) - Who provides an excellent database & image resource and shows me how to use
-  them.
-* [@Bluefissure](https://github.com/Bluefissure) - Whose project [FFXIVBOT](https://github.com/Bluefissure/FFXIVBOT)
-  inspired me.
-* @Mian - Who provides screenshots of Moegirl Wiki KanColle Column, so I can provide an image format ship information
-  response for convenient.
-* @Wei - My friend who noticed me that I can't just leave a mess on Github then pretend it doesn't exist, that goes
-  against professionalism.
