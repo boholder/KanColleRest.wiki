@@ -9,17 +9,11 @@ speaker, so please forgive and point out the grammar and spelling errors in this
 
 ## API
 
-All APIs only accept `GET` requests now.
+All APIs only accept `GET` method now. `v1` in URL stands for version 1.0.
 
-目前所有API只接受 `GET` 方法。
+目前所有API只接受 `GET` 方法。URL中的`v1`表示1.0版本。
 
-### How to use each API 各个API的使用方式
-
-`v1` in URL stands for version 1.0.
-
-URL中的`v1`表示1.0版本，留个修改的口总是好的。
-
-#### Ship 舰娘
+### Ship 舰娘
 
 * [v1/ship/info](https://github.com/boholder/KanColleREST/wiki/api-ship-info)
     * Ships information
