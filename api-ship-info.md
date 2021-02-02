@@ -382,7 +382,7 @@ Take Shiratsuyu Class Destroyer: **Murasame** as an example.
 
 request url: **host/v1/ship/info? `match=村雨` & `matchfmt=zh_cn` & `resfmt=json`**
 
-[It's too long, I've put it to another page.](https://github.com/boholder/KanColleREST/wiki/example-ship-info-response)
+[It's too long, I've put it to another page.](https://github.com/boholder/KanColleREST/wiki/example-ship-info-json-response)
 
 ### 3.2. Image format 图片格式
 
