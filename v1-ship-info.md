@@ -1,16 +1,16 @@
 # v1/ship/info
 
-Ship's information in json or image format. Don't be afraid of the length of this document, You can use API with just a
+Ships information in json or image format. Don't be afraid of the length of this document, You can use API with just a
 few readings about parameters descriptions.
 
 舰娘信息，包括游戏数据和声优画师之类咨询和CG链接。不要害怕文章长度，你只需读一下关于参数的介绍便可使用。
 
-Query URL quick example 简单示例URL :
+Request url example 示例URL:
 **http://domain/v1/ship/info? `match=murasame` [& `matchfmt=en_us`] [& `resfmt=json`]**
 
 ## 1. Parameters 参数
 
-### 1.1. Overall list 一览表
+### 1.1. Overall 一览表
 
 For details, please refer to the corresponding section below.
 
@@ -18,13 +18,14 @@ For details, please refer to the corresponding section below.
 
 |parameter name|must required parameter|values|default value|brief description|
 |---|---|---|---|---|
-|match|Yes|user input|N/A|value for matching ship, ship's name or id* |
+|match|Yes|custom input|N/A|value for matching ship, ship's name or id* |
 |matchfmt|No|`id`<br>`ja_kana`<br>`ja_jp`<br>`en_us` <br>`zh_cn`|`zh_cn`|match value's format|
 |resfmt|No|`json`<br>`img`|`json`|response format|
 
-* `id` match format is specially relative to the database record id, not the id in the in-game memory album.
-
----
+* `id` match format is specially relative
+  to [the database](https://github.com/TeamFleet/WhoCallsTheFleet-DB/blob/master/db/ships.nedb) record id, not the id in
+  the in-game memory album.
+* One `id` represent one ship's one model, so one ship always has more than one "ship id".
 
 |参数名|是否必须|取值|默认值|简单说明|
 |---|---|---|---|---|
@@ -32,29 +33,26 @@ For details, please refer to the corresponding section below.
 |matchfmt|否|`id`<br>`ja_kana`<br>`ja_jp`<br>`en_us` <br>`zh_cn`|`zh_cn`|匹配值的格式|
 |resfmt|否|`json`<br>`img`|`json`|响应的格式|
 
-* 匹配格式的舰娘id为数据库id，非游戏内图鉴id。
+* 匹配格式的舰娘id为[数据库](https://github.com/TeamFleet/WhoCallsTheFleet-DB/blob/master/db/ships.nedb)id，非游戏内图鉴id。
+* 一个id为单个舰娘的某个形态，即单个舰娘通常对应多个"ship id"
 
-### 1.1.1. match  (match value 匹配值)
+### 1.2. match  (match value 匹配值)
 
 |must required parameter?|是否必须？|Yes|
 |---|---|---|
 |-|-|-|
 
-#### Value&meaning 取值与含义
-
-* String or Number type.
+* String or Number format.
 * Represent for ship's name or in-database id.
 * Be used to matching ship.
 * For the match formats, see the `matchfmt` parameter.
 * 字符串或数字，舰娘名或数据库内id，具体格式参照`matchfmt`参数。
 
-### 1.1.2. matchfmt (match format) 匹配格式
+### 1.3. matchfmt (match format) 匹配格式
 
 |must required parameter?|是否必须？|No|
 |---|---|---|
 |Default value|默认值|`zh_cn`|
-
-#### Values&meaning 取值与含义
 
 * `id`
     * In-database record id.
@@ -94,13 +92,11 @@ For details, please refer to the corresponding section below.
 1. 数据集里好像有一些名字是缺失的，碰到缺失情况请帮忙更新并commit到项目 [WhoCallsTheFleet-DB](https://github.com/TeamFleet/WhoCallsTheFleet-DB)。
 2. 关于海外舰的匹配，译名可能引起歧义，请以`ja_jp`为优先格式。部分海外舰只有`ja_jp`和`zh_cn`格式的名字，且`ja_jp`名字为游戏内名字，可能为英语（U-511）,俄语（Ташкент）等.
 
-### 1.1.3. resfmt    (response format)    响应格式
+### 1.4. resfmt    (response format)    响应格式
 
 |must required parameter?|是否必须？|No|
 |---|---|---|
 |Default value|默认值|`json`|
-
-#### Values&meaning 取值与含义
 
 * `json`
     * Response in json format
@@ -131,8 +127,6 @@ which is irrelevant for API usage, so I will not translate it.
 -->
 
 ## 2. Response description 响应属性解释
-
-### 2.0 Short explanation
 
 The server accurately matches all models of **one** ship according to the request and respond. When the name in the
 name-based request is incomplete, the server will return 400 with possible complete name
@@ -378,12 +372,12 @@ Take Shiratsuyu Class Destroyer: **Murasame** as an example.
 
 ### 3.1. Json format	json格式
 
-request url: **host/v1/ship/info? `match=村雨` & `matchfmt=zh_cn` & `resfmt=json`**
+Request url: **host/v1/ship/info? `match=村雨` & `matchfmt=zh_cn` & `resfmt=json`**
 
 [It's too long, I've put it to another page.](https://github.com/boholder/KanColleREST/wiki/example-ship-info-json-response)
 
 ### 3.2. Image format 图片格式
 
-request url: **host/v1/ship/info? `match=村雨` & `matchfmt=zh_cn` & `resfmt=img`**
+Request url: **host/v1/ship/info? `match=村雨` & `matchfmt=zh_cn` & `resfmt=img`**
 
-![example image](https://github.com/boholder/KanColleRest/blob/master/doc/wiki/api/example-ship-info-image.png?raw=true)
+![example image](https://github.com/boholder/KanColleRest/blob/master/doc/other/example-ship-info-image.png?raw=true)

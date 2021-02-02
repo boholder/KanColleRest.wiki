@@ -1,9 +1,8 @@
 # Setting up the server
 
 > Attention here.
-> Cloning this project will cost 2.3G (all from submodules) traffic,
-> small bandwidth or billing traffic server should be reconsidered whether to clone this project 
-> or directly download it via a resuming download link.
+> Cloning this project will cost 2.3G (the main project 315M + submodules 2G) traffic,
+> small bandwidth or billing traffic server should be reconsidered whether to clone this project.
 > (Apologize again for the size.)
 
 1. Run install script uploaded on github (or review it before):
