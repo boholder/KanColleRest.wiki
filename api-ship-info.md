@@ -1,7 +1,5 @@
 # v1/ship/info
 
-## 0. Introduction 介绍
-
 Ship's information in json or image format. Don't be afraid of the length of this document, You can use API with just a
 few readings about parameters descriptions.
 
@@ -388,4 +386,4 @@ request url: **host/v1/ship/info? `match=村雨` & `matchfmt=zh_cn` & `resfmt=js
 
 request url: **host/v1/ship/info? `match=村雨` & `matchfmt=zh_cn` & `resfmt=img`**
 
-![example image](https://github.com/boholder/KanColleREST/tree/master/doc/wiki/api/example-ship-info-image.png)
+![example image](https://github.com/boholder/KanColleRest/blob/master/doc/wiki/api/example-ship-info-image.png?raw=true)
